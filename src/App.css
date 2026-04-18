@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #1a1a2e;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Pokéball pattern background */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background-image: 
+    radial-gradient(circle at 50% 50%, transparent 28%, rgba(255,255,255,0.03) 28%, rgba(255,255,255,0.03) 32%, transparent 32%),
+    radial-gradient(circle at 50% 50%, transparent 48%, rgba(255,255,255,0.02) 48%, rgba(255,255,255,0.02) 52%, transparent 52%);
+  background-size: 80px 80px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+::-webkit-scrollbar-thumb {
+  background: #cc0000;
+  border-radius: 4px;
+}
+
+/* Pokéball divider line */
+.pokeball-divider {
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #cc0000 50%, white 50%);
+  position: relative;
+  margin: 8px 0;
+}
+
+.pokeball-divider::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background: white;
+  border: 3px solid #333;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
